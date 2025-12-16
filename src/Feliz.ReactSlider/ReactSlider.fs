@@ -12,7 +12,7 @@ type ReactSlider =
     /// Creates a new Slider component.
 
     static member inline slider(props: ISliderProp seq) =
-        Interop.reactApi.createElement (Interop.slider, createObj !!props)
+        ReactLegacy.createElement (Interop.slider, createObj !!props)
     static member inline children(children: ReactElement list) =
         unbox<ISliderProp> (prop.children children)
 
