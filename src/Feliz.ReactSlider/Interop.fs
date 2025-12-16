@@ -6,7 +6,7 @@ open Fable.Core.JsInterop
 [<Erase; RequireQualifiedAccess>]
 module Interop =
     importSideEffects "rc-slider/assets/index.css"
-    let slider: obj = importDefault "rc-slider"
+    let slider: Feliz.ReactElement = importDefault "rc-slider"
 
     let inline mkSliderProp (key: string) (value: obj) : ISliderProp = unbox (key, value)
     let inline mkDotStyleProp (key: string) (value: obj) : IDotStyleProp = unbox (key, value)
